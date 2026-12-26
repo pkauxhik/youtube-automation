@@ -1,0 +1,20 @@
+{
+  "name": "youtube-automation",
+  "version": "1.0.0",
+  "description": "Fully agent-run YouTube channel pipeline in Node.js: script -> voiceover -> stock footage -> captions -> edit -> thumbnail -> upload",
+  "type": "module",
+  "main": "src/run.js",
+  "scripts": {
+    "start": "node src/run.js",
+    "auth": "node src/auth.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "googleapis": "^191.0.0",
+    "msedge-tts": "^2.1.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

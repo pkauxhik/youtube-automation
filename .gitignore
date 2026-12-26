@@ -1,0 +1,7 @@
+node_modules/
+.env
+client_secrets.json
+token.json
+output/
+assets/clips/
+assets/audio/
